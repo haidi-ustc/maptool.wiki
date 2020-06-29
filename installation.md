@@ -1,0 +1,1 @@
+this page will show something about installation
